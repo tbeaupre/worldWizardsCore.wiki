@@ -17,13 +17,13 @@ World Wizards currently only searches for asset bundles at this locatoin and doe
 
 
 
-##Using Your newly created Tile in World Wizards
+## Using Your newly created Tile in World Wizards
 
 Now that you have created your new World Wizards asset bundle, you probably want to use it in your World WIzards project.
 
 
 
-##Create a small script to load your new tile.
+## Create a small script to load your new tile.
 
     using UnityEngine;
     public class ExampleScript() : Monobehaviour{

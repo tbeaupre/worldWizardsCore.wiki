@@ -3,7 +3,7 @@ This process is subject to change as development on World Wizards progresses.
 
 To create a **tile** for World Wizards, simply add the **WWResourceMetaData** component to your tile prefab.
 
-World Wizards currently expects all tiles to fit a 10x10 cube and have their pivot at the center of this 10x10 cube. Be sure to configure which walls should be navigable. World Space +Z is considered the North facing wall. To assist in properly setting up tiles, download and import the **TileSetupGuide** unitypackage which contains an model to make sure your tile's dimensions and walls are setup correctly. The TileSetupGuide is available in the wikiResources [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) of this repository.
+World Wizards currently expects all tiles to fit a 10x10 cube and have their pivot at the center of this 10x10 cube. Be sure to configure which walls should be navigable. World Space +Z is considered the North facing wall. To assist in properly setting up tiles, download and import the **TileSetupGuide** unitypackage which contains a model to make sure your tile's dimensions and walls are setup correctly. The TileSetupGuide is available in the wikiResources [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) of this repository.
 
 ![](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/TileGuide.png?raw=true "Optional Title")
 
@@ -16,14 +16,14 @@ World Wizards currently only searches for asset bundles at this location and doe
 
 
 
-## Using Your newly created Tile in World Wizards
+## Using Your Newly Created Tile in World Wizards
 
-Now that you have created your new World Wizards asset bundle, you probably want to use it in your World Wizards project.
+Now that you have created your new World Wizards asset bundle, you will probably want to use it in your World Wizards project.
 
 First, create an empty GameObject in your Unity scene. Add the **SceneGraphController** component to this empty GameObject.
-Then create the below script and attach it to your empty GameObject as well. Note, this script uses the **ww_basic_assets** Asset Bundle and instantiates the **tile_wallbrick** tile. Replaces these two strings in the Example script with your AssetBundle name and tile name. Or, you can leave the script as is and use the ww_basic_assets available in this repo [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) here by moving them to your Project/AssetBundles folder. 
+Next, create the following script and attach it to your empty GameObject as well. Note, this script uses the **ww_basic_assets** Asset Bundle and instantiates the **tile_wallbrick** tile. Replaces these two strings in the Example script with your AssetBundle name and tile name. Or, you can leave the script as is and use the ww_basic_assets available in this repo [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) by moving them to your Project/AssetBundles folder. 
 
-## Create a small script to load your new tile.
+## Create a Small Script to Load Your New Tile.
 
     using UnityEngine;
     using WorldWizards.core.controller.level;

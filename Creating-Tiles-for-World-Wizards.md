@@ -13,7 +13,7 @@ Then add this tile prefab to your desired asset bundle and build the asset bundl
 
 
 The resulting asset bundle must be located in your Project/AssetBundle/ directory.
-World Wizards currently only searches for asset bundles at this locatoin and does not look inside the Windows or OSX folders.
+World Wizards currently only searches for asset bundles at this locatoin and does not look inside subfolders like the Windows or OSX folders.
 
 
 
@@ -21,7 +21,8 @@ World Wizards currently only searches for asset bundles at this locatoin and doe
 
 Now that you have created your new World Wizards asset bundle, you probably want to use it in your World WIzards project.
 
-
+First, create an empty GameObject in your Unity scene. Add the SceneGraphController component to this empty GameObject.
+Then create the below script and attach it to your empty GameObject as well.
 
 ## Create a small script to load your new tile.
 

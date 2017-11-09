@@ -8,7 +8,7 @@ To create a **tile** for World Wizards, simply add the **WWMetaData** component 
 
 World Wizards currently expects all tiles to fit a 10x10 cube and have their pivot at the center of this 10x10 cube. Be sure to configure which walls should be navigable. World Space +Z is considered the North facing wall. To assist in properly setting up tiles, download the TileSetupGuide package which contains an object to make sure your tile's dimensions and walls are setup correctly.
 
-![Alt text](/relative/path/to/img.jpg?raw=true "Optional Title")
+![Alt text](/wikiImages/TileGuide.png?raw=true "Optional Title")
 
 
 Then add this tile prefab to your desired asset bundle and build the asset bundle.

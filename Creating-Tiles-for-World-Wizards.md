@@ -4,7 +4,7 @@ This process is subject to change as development on World Wizards progresses.
 
 To create a **tile** for World Wizards, simply add the **WWResourceMetaData** component to your tile prefab.
 
-World Wizards currently expects all tiles to fit a 10x10 cube and have their pivot at the center of this 10x10 cube. Be sure to configure which walls should be navigable. World Space +Z is considered the North facing wall. To assist in properly setting up tiles, download the TileSetupGuide package which contains an object to make sure your tile's dimensions and walls are setup correctly.
+World Wizards currently expects all tiles to fit a 10x10 cube and have their pivot at the center of this 10x10 cube. Be sure to configure which walls should be navigable. World Space +Z is considered the North facing wall. To assist in properly setting up tiles, download and import the TileSetupGuide unitypackage which contains an model to make sure your tile's dimensions and walls are setup correctly.
 
 ![Alt text](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiImages/TileGuide.png?raw=true "Optional Title")
 
@@ -26,12 +26,37 @@ Now that you have created your new World Wizards asset bundle, you probably want
 ## Create a small script to load your new tile.
 
     using UnityEngine;
-    public class ExampleScript() : Monobehaviour{
+    using WorldWizards.core.controller.level;
+    using WorldWizards.core.controller.level.utils;
+    using WorldWizards.core.entity.coordinate;
     
-        void Start(){
-            // load up the new tile
-        
+    namespace WorldWizards.core.experimental
+    {
+        /// <summary>
+        /// Example script for loading a tile from an asset bundle, instantiating it, and adding it to the SceneGraph.
+        /// </summary>
+        public class Example : MonoBehaviour
+        {
+            
+            string assetBundleName = "ww_basic_assets"; // the exact name of the Asset Bundle
+            string assetName = "tile_wallbrick"; // the exact name of the tile inside of the Asset Bundle
+    
+            void Start()
+            {
+                // Get a reference to the SceneGraphController
+                SceneGraphController sceneGraphController = FindObjectOfType<SceneGraphController>();
+            
+                // load all asset bundles located at Project/AssetBundles
+                ResourceLoader.LoadResources();
+                
+                // create a coordinate to place the tile 
+                var coordinate = new Coordinate(0,0,0);
+                // create the data needed to instantiate this tile
+                var tileData = WWObjectFactory.CreateNew(coordinate, string.Format("{0}_{1}", assetBundleName, assetName));
+                // instantiate the tile in the world
+                var tile = WWObjectFactory.Instantiate(tileData); 
+                // add the newly created tile to the SceneGraph
+                sceneGraphController.Add(tile);
+            }  
         }
-    
-    
     }

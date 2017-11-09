@@ -10,7 +10,7 @@ World Wizards currently expects all tiles to fit a 10x10 cube and have their piv
 
 
 ![](/wikiImages/TileGuide.png)
-![Alt text](worldWizardsCore/wikiImages/TileGuide.png?raw=true "Optional Title")
+![Alt text](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiImages/TileGuide.png?raw=true "Optional Title")
 
 
 Then add this tile prefab to your desired asset bundle and build the asset bundle.

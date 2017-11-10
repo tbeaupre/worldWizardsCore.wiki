@@ -1,5 +1,5 @@
 This process is subject to change as development on World Wizards progresses.
-
+Note, World Wizards currently depends on this [library](https://www.assetstore.unity3d.com/en/#!/content/11347) for JSON Parsing.
 
 To create a **tile** for World Wizards, simply add the **WWResourceMetaData** component to your tile prefab.
 

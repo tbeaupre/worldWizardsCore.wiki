@@ -2,8 +2,8 @@ This process is subject to change as development of World Wizards is ongoing.
 
 ## Project Setup
 Create an empty Unity Project or Open an existing Unity Project.
-Clone the [core repository](https://github.com/tbeaupre/worldWizardsCore)into your Assets folder. This is where all the World Wizards code exists.
-Clone the [resources repository] into your project. This contains prefabs, scenes, material, and other resources specific to World Wizards.
+Clone the [core repository](https://github.com/tbeaupre/worldWizardsCore) into your Assets folder. This is where all the World Wizards code exists.
+Clone the [resources repository](https://github.com/brianjkd/WWResources) into your project. This contains prefabs, scenes, material, and other resources specific to World Wizards.
 
 ## External Dependencies
 The following dependencies must be imported into your Unity Project for everything to work and compile.

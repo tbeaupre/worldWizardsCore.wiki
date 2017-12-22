@@ -7,8 +7,8 @@ Clone the [resources repository](https://github.com/brianjkd/WWResources) into y
 
 ## External Dependencies
 The following dependencies must be imported into your Unity Project for everything to work and compile.
-World Wizards currently depends on this [library](https://www.assetstore.unity3d.com/en/#!/content/11347) for JSON Parsing.
-World Wizards currently depends on Steam VR [Plugin](https://www.assetstore.unity3d.com/en/#!/content/32647).
+1. World Wizards currently depends on this [library](https://www.assetstore.unity3d.com/en/#!/content/11347) for JSON Parsing.
+1. World Wizards currently depends on Steam VR [Plugin](https://www.assetstore.unity3d.com/en/#!/content/32647).
 
 ## WWMain Setup
 In the resources folder, there is a prefab called [WW_Main]. This has a component, WWMain, which is set execute before all other scripts. This is used to initialize managers and will be used as the main entry way into WorldWizards applications. This prefab needs to be placed into your Unity Scene to access World Wizards functionality, for example communicate with the World Wizards Scene Graph.

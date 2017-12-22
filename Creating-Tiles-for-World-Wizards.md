@@ -13,7 +13,7 @@ World Wizards currently depends on Steam VR [Plugin](https://www.assetstore.unit
 ## WWMain Setup
 In the resources folder, there is a prefab called [WW_Main]. This has a component, WWMain, which is set execute before all other scripts. This is used to initialize managers and will be used as the main entry way into WorldWizards applications. This prefab needs to be placed into your Unity Scene to access World Wizards functionality, for example communicate with the World Wizards Scene Graph.
 
-
+## Creating a Tile
 To create a **tile** for World Wizards, simply add the **WWResourceMetaData** component to your tile prefab.
 
 World Wizards currently expects all tiles to fit a 10x10 cube and have their pivot at the center of this 10x10 cube. Be sure to configure which walls should be navigable. World Space +Z is considered the North facing wall. To assist in properly setting up tiles, download and import the **TileSetupGuide** unitypackage which contains a model to make sure your tile's dimensions and walls are setup correctly. The TileSetupGuide is available in the wikiResources [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) of this repository.

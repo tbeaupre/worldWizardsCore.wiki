@@ -33,7 +33,7 @@ World Wizards currently only searches for asset bundles at this location and doe
 Now that you have created your new World Wizards asset bundle, you will probably want to use it in your World Wizards project.
 
 First, create an empty GameObject in your Unity scene. Add the **SceneGraphController** component to this empty GameObject.
-Next, create the following script and attach it to your empty GameObject as well. Note, this script uses the **ww_basic_assets** Asset Bundle and instantiates the **tile_wallbrick** tile. Replaces these two strings in the Example script with your AssetBundle name and tile name. Or, you can leave the script as is and use the ww_basic_assets available in this repo [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) by moving them to your Project/AssetBundles folder. Note, this asset bundle was created on a Mac and may have shader/ material issues on a Windows machine.
+Next, create the following script and attach it to your empty GameObject as well. Note, this script uses the **ww_basic_assets** Asset Bundle and instantiates the **tile_wallbrick** tile. Replace these two strings in the Example script with your AssetBundle name and tile name. Or, you can leave the script as is and use the ww_basic_assets available in this repo [folder](https://github.com/tbeaupre/worldWizardsCore/blob/master/wikiResources/) by moving them to your Project/AssetBundles folder. Note, this asset bundle was created on a Mac and may have shader/ material issues on a Windows machine.
 
 ## Create a Small Script to Load Your New Tile.
 

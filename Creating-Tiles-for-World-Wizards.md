@@ -1,5 +1,18 @@
-This process is subject to change as development on World Wizards progresses.
-Note, World Wizards currently depends on this [library](https://www.assetstore.unity3d.com/en/#!/content/11347) for JSON Parsing.
+This process is subject to change as development of World Wizards is ongoing.
+
+## Project Setup
+Create an empty Unity Project or Open and existing Unity Project.
+Clone the [core repository](https://github.com/tbeaupre/worldWizardsCore)into your Assets folder. This is where all the World Wizards code exists.
+Clone the [resources repository] into your project. This contains prefabs, scenes, material, and other resources specific to World Wizards.
+
+## External Dependencies
+The following dependencies must be imported into your Unity Project for everything to work and compile.
+World Wizards currently depends on this [library](https://www.assetstore.unity3d.com/en/#!/content/11347) for JSON Parsing.
+World Wizards currently depends on Steam VR [Plugin](https://www.assetstore.unity3d.com/en/#!/content/32647).
+
+## WWMain Setup
+In the resources folder, there is a prefab called [WW_Main]. This has a component, WWMain, which is set execute before all other scripts. This is used to initialize managers and will be used as the main entry way into WorldWizards applications. This prefab needs to be placed into your Unity Scene to access World Wizards functionality, for example communicate with the World Wizards Scene Graph.
+
 
 To create a **tile** for World Wizards, simply add the **WWResourceMetaData** component to your tile prefab.
 
@@ -13,7 +26,6 @@ Then add this tile prefab to your desired asset bundle and build the asset bundl
 
 The resulting asset bundle must be located in your Project/AssetBundle/ directory.
 World Wizards currently only searches for asset bundles at this location and does not look inside subfolders like the Windows or OSX folders.
-
 
 
 ## Using Your Newly Created Tile in World Wizards
@@ -43,8 +55,7 @@ Next, create the following script and attach it to your empty GameObject as well
     
             void Start()
             {
-                // Get a reference to the SceneGraphController
-                SceneGraphController sceneGraphController = FindObjectOfType<SceneGraphController>();
+ 
             
                 // load all asset bundles located at Project/AssetBundles
                 ResourceLoader.LoadResources();
